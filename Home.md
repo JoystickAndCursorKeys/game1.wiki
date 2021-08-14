@@ -1,7 +1,8 @@
-Welcome to the game1 wiki!
+Welcome to the GAME1 wiki!
 
-Game1, is "Yet Another" 2d Game engine.
-Game1 is pronounced as "Game One".
+
+GAME1, is "Yet Another" 2d Game engine.
+GAME1 is pronounced as "Game One".
 
 This is a learning project for me to program a game with JS / HTML / Canvas.
 Only newer browser are supported that support the class syntax in JS, and Canvas.
