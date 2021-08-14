@@ -8,12 +8,14 @@ This is a learning project for me to program a game with JS / HTML / Canvas.
 Only newer browser are supported that support the class syntax in JS, and Canvas.
 
 **Tested on:**
+
 * Chrome on Linux
 * Firefox on Linux
 * Chrome on Windows
 * Chrome on Apple
 
 **Preview:**
+
 Check out Asteroidz example game on.
 [https://joystickandcursorkeys.github.io/game1/examples/games/asteroids/index.html](https://joystickandcursorkeys.github.io/game1/examples/games/asteroids/index.html)
 
@@ -23,6 +25,7 @@ Other examples:
 [https://joystickandcursorkeys.github.io/game1/index.html](https://joystickandcursorkeys.github.io/game1/index.html)
 
 **Features:**
+
 * Loading Images
 * Loading Sounds
 * Loading JSON data files
