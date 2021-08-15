@@ -1,4 +1,4 @@
-A GAME1 Projects need the following as a minimum.
+# A GAME1 Projects need the following as a minimum.
 
 1. Core GAME1 JS files
 2. Main HTML File Including these files
@@ -25,7 +25,7 @@ For example the title sequence is a different state then the ingame action.
 Below is an example:
 
 
-class StateDefinitions {
+ class StateDefinitions {
 
   constructor ( demo ) {
 
@@ -77,4 +77,4 @@ class StateDefinitions {
 		
       } ;
   }
-}
+ }
