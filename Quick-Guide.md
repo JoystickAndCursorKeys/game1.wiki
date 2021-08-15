@@ -78,3 +78,21 @@ Below is an example:
 	      } ;
 	  }
 	 }
+
+# Playbooks and states
+
+A State is a like a single Moment in the game. A Playbook is a collection of such moments.
+For example:
+
+Playbook title 
+  contains:
+    State title.load
+    State title.play
+
+Playbook game
+    Contains:
+      State: game.load
+      Stage: game.playing
+      Stage: game.bonuslevel
+
+
