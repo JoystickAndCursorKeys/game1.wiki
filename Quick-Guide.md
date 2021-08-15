@@ -24,6 +24,7 @@ For example the title sequence is a different state then the ingame action.
 
 Below is an example:
 
+
 class StateDefinitions {
 
   constructor ( demo ) {
