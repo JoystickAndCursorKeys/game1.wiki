@@ -84,15 +84,17 @@ Below is an example:
 A State is a like a single Moment in the game. A Playbook is a collection of such moments.
 For example:
 
-Playbook title 
-  contains:
-    State title.load
-    State title.play
+A Playbook called "title" could contain:
+* State title.load
+* State title.play
 
-Playbook game
-    Contains:
-      State: game.load
-      Stage: game.playing
-      Stage: game.bonuslevel
+A Playbook called "game" could contain:
+* State: game.load
+* State: game.playing
+* State: game.bonuslevel
 
+# States and method groups
+There are different types of states.
+But in general states have method groups.
+A method group, is a number of methods in JS that are executing code for that state.
 
