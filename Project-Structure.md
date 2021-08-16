@@ -1,4 +1,5 @@
-The directory for the project is structures as below
+The directory for the project is structures as below.
+NOTE: The directory structure below is not enforced in any way, but it is the preferred way for GAME1. Using the preferred way makes it easier to compare your project to other projects, and example projects, or get support.
 
 	root
 	 \
