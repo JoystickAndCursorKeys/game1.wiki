@@ -98,3 +98,53 @@ There are different types of states.
 But in general states have method groups.
 A method group, is a number of methods in JS that are executing code for that state.
 
+This is defined in the following way.
+
+First let's look again at the example definition file, this section below:
+
+	    demoPlaybook.states = {
+			
+			/* Only load, play and repeat since this is a demo, not a game */
+			
+	        'load':    { _type: "LOADSILENT",  next: 'play'},
+	        'play':    { _type: "PLAY", next: 'play' },
+			
+			
+	      } ;
+
+Here you see that there is two states (for one playbook only).
+
+Each state, has a type.
+The definition of the type is done a bit earlier like this.
+
+	    this.stateTypes = {
+	      LOADSILENT:   ['LOAD'],
+	      PLAY:         ['INIT','CLEANUP','RENDER','PROCESS','HANDLEINPUT'],
+	      WATCH:        ['INIT','CLEANUP','RENDER','PROCESS'],
+	      INIT:         ['INIT'],
+	      BRANCH:       ['BRANCH']
+	    };
+	
+	    this.stateMethodSuffix = {
+	      LSRENDER:     undefined,
+	      LSPROCESS:    undefined,
+	      RENDER:       'Render',
+	      PROCESS:      'Run',
+	      HANDLEINPUT:  'Handle'
+	    };
+
+Each type has a few (pre defined) types.
+For example, the PLAY state has 5 types. This means it has a method for each of these 5 types.
+
+Each type has 1 or more methods attached to it. Simple states just one.
+The stateMethodSuffix record overrides standard suffixes.
+ 
+The name of the method is <statename_lc><suffix>
+
+So we have the following methods for example:
+
+playRender
+playRun
+playHandle
+etc...
+
