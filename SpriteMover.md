@@ -31,7 +31,7 @@ This contains all the properties for rendering and moving.
 * The offset.  Normally the offset is so, that when you draw a sprite on coords (x,y), the center of the sprite will be on coord(x,y).  With the offset, you can change that behaviour.
 * Collision boxes. To detect if sprites are collided.
 
-## The SpriteMover object. 
+## 3.The SpriteMover object. 
 This is the code that needs to be executed explicitly to move the sprite, detect collisions, and render sprites.
 Also it the class that contains the collection or set of sprites.
 
