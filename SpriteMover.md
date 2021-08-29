@@ -41,10 +41,16 @@ When the sprite exists the boundary box, you can decide if the sprite bounces ba
 ### Rendering and collisions
 Sprites are rendered based on the SpriteImage or SpriteAnim they point to.  Collision detection also.
 
-GAME1 uses collision boxes.  This is a speed optimization. However sprite images are hardly square. Bullets are round, cars are rectangular (ish), and dragons have, well, dragon shapes.  So to make the collision accurate and speed optimal GAME1, enables the image to be divided up into boxes.  So the accuracy becomes more.  The top accuracy is one box per pixel, but this of course is very slow. So you can set the granularity of collision box, to something less granular. For example 4 pixels.  Collision detection is a little complex, but GAME1, has 2 simple parameters to work with. CollisionBoxGanularity. This is just a single number.  And enable-per-sprite collision detection. (smoke does not need to be detected in most cases, neither do 'particles')
+SpriteImage object contain a single RGBA image. 
+For convenience, you can load any RGB image, and use a "background" color, to create a mask. The result will be a sprite that will only 
+draw pixels that "are not" the background color. However you can have more "shades of transparency" in the loaded image. to have
+semi transparent pixels. 
 
+SpriteImage uses collision boxes, to detect collisions between two sprites.  
+This is a speed optimization. However sprite images are hardly square. Bullets are round, cars are rectangular (ish), and dragons have, well, dragon shapes.  So to make the collision accurate and speed optimal GAME1, enables the image to be divided up into boxes.  So the accuracy becomes more.  The top accuracy is one box per pixel, but this of course is very slow. So you can set the granularity of collision box, to something less granular. For example 4 pixels.  Collision detection is a little complex, but GAME1, has 2 simple parameters to work with. CollisionBoxGanularity. This is just a single number.  And enable-per-sprite collision detection. (smoke does not need to be detected in most cases, neither do 'particles')
 
- 
+SpriteAnim is more or less an array of SpriteImage.  It uses each SpriteImage as a single frame of animation.
+The constructur of SpriteAnim allows for a gridw and gridh parameter.  This basically "cuts" a single image into square parts. Each square part will be a SpriteImage or frame.  Each frame has it's own collision boxes.  So correct collision detection is maintained when using a SpriteAnim.
 
 
 All sprites are canvases in your browser.  So in practice everything you can do with a canvas, you can do with a sprite.
