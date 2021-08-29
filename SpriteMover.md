@@ -7,6 +7,8 @@ The sprites support the following features.
 * Collision detection.
 * Effects.
 
+All sprites are canvases in your browser.  So in practice everything you can do with a canvas, you can do with a sprite.
+
 Note: Please take regard of performance yourself. The more fancy effects, the more sprites on screen, and the larger the sprites, the harder the browser has to work to keep up.  Test the limits, before publishing a game that only works on your browser and hardware.
 
 There are 3 parts to the sprite mover library:
@@ -61,5 +63,12 @@ This is a speed optimization. However sprite images are hardly square. Bullets a
 SpriteAnim is more or less an array of SpriteImage.  It uses each SpriteImage as a single frame of animation.
 The constructur of SpriteAnim allows for a gridw and gridh parameter.  This basically "cuts" a single image into square parts. Each square part will be a SpriteImage or frame.  Each frame has it's own collision boxes.  So correct collision detection is maintained when using a SpriteAnim.
 
+# Multiple sprite sets
+There is nothing that says you can have only one sprite mover object.
+You can use for example several SpriteMover objects, each containing a different set of sprites.
 
-All sprites are canvases in your browser.  So in practice everything you can do with a canvas, you can do with a sprite.
+You can use this for:
+* Optimization.  Put all non colliding sprites in a different SpriteMover object.  This way collision detection does not need to 
+  skip (for example) several 100 particle sprites for each frame.
+* Depth. You can render for example first the SpriteMover that contains the "shadows", and then the one that contains the "players, enemies and bullets", and lastly you can render the clouds. 
+* Play fields.  You could render one set of sprites on one play field, and another sets of sprites on a different "play field" canvas.
