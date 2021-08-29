@@ -17,8 +17,8 @@ The following example shows how this can be done, from the main index.html file.
 
 Only boot.js is mandatory.
 
--blockfont.js is used to write color-full text on the screen
--spritemover.js is an implementation of software sprites
+* blockfont.js is used to write color-full text on the screen
+* spritemover.js is an implementation of software sprites
 
 
 In this case the core files, are located under ../../../core
