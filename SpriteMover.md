@@ -19,11 +19,11 @@ A sprite is just an object in JS.  The sprite contains all properties needed for
 In it's simplest form, it's an image, with an onscreen x and y position. 
 However it also contains:
 * dx/dy attributes. This makes it easier to move many sprites "automatically"
-* linkage. A sprites position can be linked to another sprites position. 
-* boundary.  A boundary box can be set to a sprite. 
-* collision boxes. This makes it possible to see when two sprites "collide"
+* Linkage. A sprites position can be linked to another sprites position. 
+* Boundary.  A boundary box can be set to a sprite. 
+* Collision boxes. This makes it possible to see when two sprites "collide"
 * Animations (a sequence of images)
-* display effects. Rotate, transparency and composite operator.  Note: Some of these disable the possibility of collision detection.
+* Display effects. Rotate, transparency and composite operator.  Note: Some of these disable the possibility of collision detection.
 
 ## 2. The SpriteImage (or SpriteAnim). 
 This contains all the properties for rendering and moving.
