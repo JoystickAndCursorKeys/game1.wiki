@@ -1,6 +1,13 @@
 # What is it?
 Sprite mover is an implementation of software sprites.
-There are 3 parts to it:
+The sprites support the following features.
+* RGBA images. (Images with a alpha or transparency channel)
+* Animated sprites.
+* Auto-movement.
+* Collision detection.
+* Effects.
+
+There are 3 parts to sprite mover:
 
 ## The Sprite object
 A sprite is just an object in JS.  The sprite contains all properties needed for rendering, moving and collision detection.
