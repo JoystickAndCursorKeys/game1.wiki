@@ -9,9 +9,9 @@ The sprites support the following features.
 
 Note: Please take regard of performance yourself. The more fancy effects, the more sprites on screen, and the larger the sprites, the harder the browser has to work to keep up.  Test the limits, before publishing a game that only works on your browser and hardware.
 
-There are 3 parts to sprite mover:
+There are 3 parts to the sprite mover library:
 
-## The Sprite object
+## 1. The Sprite object
 A sprite is just an object in JS.  The sprite contains all properties needed for rendering, moving and collision detection.
 
 In it's simplest form, it's an image, with an onscreen x and y position. 
@@ -23,13 +23,13 @@ However it also contains:
 * Animations (a sequence of images)
 * display effects. Rotate, transparency and composite operator.  Note: Some of these disable the possibility of collision detection.
 
-## The sprite image (or animation). 
+## 2. The SpriteImage (or SpriteAnim). 
 This contains all the properties for rendering and moving.
 * A canvas containing the image. (in RGBA format)
 * The offset.  Normally the offset is so, that when you draw a sprite on coords (x,y), the center of the sprite will be on coord(x,y).  With the offset, you can change that behaviour.
 * Collision boxes. To detect if sprites are collided.
 
-## The sprite mover. 
+## The SpriteMover object. 
 This is the code that needs to be executed explicitly to move the sprite, detect collisions, and render sprites.
 Also it the class that contains the collection or set of sprites.
 
@@ -55,8 +55,8 @@ For convenience, you can load any RGB image, and use a "background" color, to cr
 draw pixels that "are not" the background color. However you can have more "shades of transparency" in the loaded image. to have
 semi transparent pixels. 
 
-SpriteImage uses collision boxes, to detect collisions between two sprites.  
-This is a speed optimization. However sprite images are hardly square. Bullets are round, cars are rectangular (ish), and dragons have, well, dragon shapes.  So to make the collision accurate and speed optimal GAME1, enables the image to be divided up into boxes.  So the accuracy becomes more.  The top accuracy is one box per pixel, but this of course is very slow. So you can set the granularity of collision box, to something less granular. For example 4 pixels.  Collision detection is a little complex, but GAME1, has 2 simple parameters to work with. CollisionBoxGanularity. This is just a single number.  And enable-per-sprite collision detection. (smoke does not need to be detected in most cases, neither do 'particles')
+SpriteImage also uses collision boxes, to detect collisions between two sprites.  
+This is a speed optimization. However sprite images are hardly square. Bullets are round, cars are rectangular (ish), and dragons have, well, dragon shapes.  So to make the collision accurate and speed optimal GAME1, enables the image to be divided up into boxes.  So the accuracy becomes more.  The top accuracy is one box per pixel, but this of course is very slow. So you can set the granularity of collision box, to something less granular. For example 4 pixels.  Collision detection is a little complex, but GAME1, has 2 simple parameters to work with. CollisionBoxGranularity. This is just a single number.  And enable-per-sprite collision detection. (smoke does not need to be detected in most cases, neither do 'particles')
 
 SpriteAnim is more or less an array of SpriteImage.  It uses each SpriteImage as a single frame of animation.
 The constructur of SpriteAnim allows for a gridw and gridh parameter.  This basically "cuts" a single image into square parts. Each square part will be a SpriteImage or frame.  Each frame has it's own collision boxes.  So correct collision detection is maintained when using a SpriteAnim.
