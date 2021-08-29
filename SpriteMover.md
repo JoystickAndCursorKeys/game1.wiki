@@ -1,7 +1,7 @@
 # What is it?
 Sprite mover is an implementation of software sprites.
 The sprites support the following features.
-* RGBA images. (Images with a alpha or transparency channel)
+* RGBA images of "any" size. (Images with a alpha or transparency channel)
 * Animated sprites.
 * Auto-movement.
 * Collision detection.
