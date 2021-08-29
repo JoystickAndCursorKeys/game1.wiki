@@ -44,13 +44,6 @@ Sprites are rendered based on the SpriteImage or SpriteAnim they point to.  Coll
 GAME1 uses collision boxes.  This is a speed optimization. However sprite images are hardly square. Bullets are round, cars are rectangular (ish), and dragons have, well, dragon shapes.  So to make the collision accurate and speed optimal GAME1, enables the image to be divided up into boxes.  So the accuracy becomes more.  The top accuracy is one box per pixel, but this of course is very slow. So you can set the granularity of collision box, to something less granular. For example 4 pixels.  Collision detection is a little complex, but GAME1, has 2 simple parameters to work with. CollisionBoxGanularity. This is just a single number.  And enable-per-sprite collision detection. (smoke does not need to be detected in most cases, neither do 'particles')
 
 
-## The SpriteImage and SpriteAnim objects
-
-
-## The SpriteMover object
-
-
-
  
 
 
