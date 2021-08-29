@@ -7,6 +7,8 @@ The sprites support the following features.
 * Collision detection.
 * Effects.
 
+Note: Please take regard of performance yourself. The more fancy effects, the more sprites on screen, and the larger the sprites, the harder the browser has to work to keep up.  Test the limits, before publishing a game that only works on your browser and hardware.
+
 There are 3 parts to sprite mover:
 
 ## The Sprite object
