@@ -12,12 +12,12 @@ Example loading:
 ```...
 
 myPlaybook.states = {
-        **load**':                 { _type: "LOADSILENT",  next: 'loadLevel'},
+        **'load'**:                 { _type: "LOADSILENT",  next: 'loadLevel'},
 
 ...
 
 this.playbooks = {
-        game: { object: myGame, enter: '**load**', definition: this },
+        game: { object: myGame, enter: 'load', definition: this },
 ...
 ```
 
