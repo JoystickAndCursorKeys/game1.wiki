@@ -9,20 +9,22 @@ Example loading:
 
 --- statedefinitions.js
 
-...
+```...
 
 myPlaybook.states = {
-        `'**load**':                 { _type: "LOADSILENT",  next: 'loadLevel'},
+        **load**':                 { _type: "LOADSILENT",  next: 'loadLevel'},
 
 ...
 
 this.playbooks = {
         game: { object: myGame, enter: '**load**', definition: this },
 ...
+```
 
 --- mygamedefinition.js
+```
 
-```class myGameDefinition {```
+class myGameDefinition {
 
   **load**( _action_, _data_ ) {
 
@@ -44,7 +46,7 @@ this.playbooks = {
        this.sound = data.resources.audioArray['mysound'];  //Ready to use now. Object of type "Audio".
 
 }
-
+```
 
 Note that the actual loading is being taken care of by GAME1.
 Your code just needs to point out on what urls the assets live, and assign variables to store the assets in.
