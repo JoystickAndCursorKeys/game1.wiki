@@ -12,7 +12,7 @@ Example loading:
 ```...
 
 myPlaybook.states = {
-        **'load'**:                 { _type: "LOADSILENT",  next: 'loadLevel'},
+        'load':                 { _type: "LOADSILENT",  next: 'loadLevel'},
 
 ...
 
@@ -26,9 +26,9 @@ this.playbooks = {
 
 class myGameDefinition {
 
-  **load**( _action_, _data_ ) {
+  load( _action_, _data_ ) {
 
-    if( _action_ == '_GETURLS_' ) {
+    if( _action_ == 'GETURLS' ) {
 
       var audio = [];
       var pictures = [];
@@ -63,6 +63,21 @@ GIF may be useful in some cases.
 Sprites can be initialized with a loaded picture as the source.
 
 ### Sprite Animations
+Sprites animations can be initialized with a loaded picture as the source.  The loaded picture has to be organized like an image strip.
+This means, all frames of the animation should be laid out in a grid, or column or row pattern in a single image.
+
+You need to specify yourself the dimensions of the "grid", when initializing an animation.  Also you need to specify the 
+transparent background color, and the resolution of the collision boxes.
+
+```
+    this.anim = new SpriteAnim( 
+              myLoadedPic ,     //loaded image
+              32, 32,           //grid size
+              {r: 0, g:0, b:0}, //rgb values of the color to be made transparent
+              { xGranularity: 8, yGranularity: 8 } //collision granularity resolution
+            );
+```
+
 ## Sounds & Music
 ## Data files
 
