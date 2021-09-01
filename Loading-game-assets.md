@@ -12,7 +12,7 @@ Example loading:
 ...
 
 myPlaybook.states = {
-        '**load**':                 { _type: "LOADSILENT",  next: 'loadLevel'},
+        `'**load**':                 { _type: "LOADSILENT",  next: 'loadLevel'},
 
 ...
 
@@ -22,26 +22,26 @@ this.playbooks = {
 
 --- mygamedefinition.js
 
-class myGameDefinition {
+```class myGameDefinition {```
 
   **load**( _action_, _data_ ) {
 
     if( _action_ == '_GETURLS_' ) {
 
-    var audio = [];
-    var pictures = [];
+      var audio = [];
+      var pictures = [];
 
-    pictures['mypicture']= 'res/gfx/mypicture.png';
+      pictures['mypicture']= 'res/gfx/mypicture.png';
    
-    audio['mysound'] = 'res/sfx/mysound.mp3';
+      audio['mysound'] = 'res/sfx/mysound.mp3';
 
-    return {  imgSrcArray: pictures, audioSrcArray: audio } ;
-}
+      return {  imgSrcArray: pictures, audioSrcArray: audio } ;
+    }
     else if( _action_ == 'LOADED' ) {
 
 
-        this.picture = data.resources.imgArray['mypicture']; //Ready to use now. Object of type "Img".
-        this.sound = data.resources.audioArray['mysound'];  //Ready to use now. Object of type "Audio".
+       this.picture = data.resources.imgArray['mypicture']; //Ready to use now. Object of type "Img".
+       this.sound = data.resources.audioArray['mysound'];  //Ready to use now. Object of type "Audio".
 
 }
 
