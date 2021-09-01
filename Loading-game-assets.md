@@ -26,9 +26,9 @@ this.playbooks = {
 
 class myGameDefinition {
 
-  load( _action_, _data_ ) {
+  load( action, data ) {
 
-    if( _action_ == 'GETURLS' ) {
+    if( action == 'GETURLS' ) {
 
       var audio = [];
       var pictures = [];
@@ -42,7 +42,7 @@ class myGameDefinition {
 
       return {  imgSrcArray: pictures, audioSrcArray: audio } ;
     }
-    else if( _action_ == 'LOADED' ) {
+    else if( action == 'LOADED' ) {
 
 
        this.picture = data.resources.imgArray['mypicture']; //Ready to use now. Object of type "Img".
