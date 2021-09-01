@@ -5,8 +5,8 @@ Welcome to the GAME1 wiki!
 GAME1, is "Yet Another" 2d Game engine.
 GAME1 is pronounced as "Game One".
 
-This is a learning project for me to program a game with JS / HTML / Canvas.
-Only newer browser are supported that support the class syntax in JS, and Canvas.
+This is a hobby project for me to program a game with JS / HTML / Canvas.
+Only newer browser are supported that support the **class syntax** in javascript, and html canvas.
 
 **Tested on:**
 
@@ -24,6 +24,13 @@ or
 
 Other examples:
 [https://joystickandcursorkeys.github.io/game1/index.html](https://joystickandcursorkeys.github.io/game1/index.html)
+
+or
+
+A small trailer on Youtube: [https://youtu.be/VxBF2hoixRc](https://youtu.be/VxBF2hoixRc)
+
+![](https://i9.ytimg.com/vi/VxBF2hoixRc/mqdefault.jpg?v=6117d1e4&sqp=COiyv4kG&rs=AOn4CLBGvmTSK94fmJyV7Kw84Zusaue9Gg)
+
 
 **Features:**
 
