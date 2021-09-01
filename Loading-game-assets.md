@@ -5,17 +5,22 @@ Javascript is highly asynchronously.  What does this mean for loading assets?  I
 1. Defining what needs to be loaded. Using the "load" method.
 2. Initializing your code when the loading is complete. Using the "load" method.
 
-Example usage of LOADSILENT state type:
+Example loading:
 
----
+--- statedefinitions.js
+
+...
+
 myPlaybook.states = {
         '**load**':                 { _type: "LOADSILENT",  next: 'loadLevel'},
 
----
+...
 
 this.playbooks = {
         game: { object: myGame, enter: '**load**', definition: this },
----
+...
+
+--- mygamedefinition.js
 
 class myGameDefinition {
 
@@ -23,23 +28,22 @@ class myGameDefinition {
 
     if( _action_ == '_GETURLS_' ) {
 
-  id='res_font3';
-    pictures[id]= 'res/font/greendawn_medium1_36x45.png';
-    this.data[ id ]={ type: 'font',  w:36, h:45, bg: {r:0, g:0, b:0} };
-
-
-
     var audio = [];
-    audio['shoot'] = 'res/sfx/cannon4.wav';
-    audio['shoot2'] = 'res/sfx/cannon4.wav';
-    audio['enemyhit'] = 'res/sfx/hit-arg3.wav';
+    var pictures = [];
+
+    pictures['mypicture']= 'res/gfx/mypicture.png';
+   
+    audio['mysound'] = 'res/sfx/mysound.mp3';
 
     return {  imgSrcArray: pictures, audioSrcArray: audio } ;
-
-
-      return;
-    }
+}
     else if( _action_ == 'LOADED' ) {
+
+
+        this.picture = data.resources.imgArray['mypicture']; //Ready to use now. Object of type "Img".
+        this.sound = data.resources.audioArray['mysound'];  //Ready to use now. Object of type "Audio".
+
+}
 
 
 Note that the actual loading is being taken care of by GAME1.
