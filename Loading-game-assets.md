@@ -32,10 +32,13 @@ class myGameDefinition {
 
       var audio = [];
       var pictures = [];
+      var data = [];
 
       pictures['mypicture']= 'res/gfx/mypicture.png';
    
       audio['mysound'] = 'res/sfx/mysound.mp3';
+   
+      data['mydata'] = 'res/text/level.txt';
 
       return {  imgSrcArray: pictures, audioSrcArray: audio } ;
     }
@@ -44,6 +47,7 @@ class myGameDefinition {
 
        this.picture = data.resources.imgArray['mypicture']; //Ready to use now. Object of type "Img".
        this.sound = data.resources.audioArray['mysound'];  //Ready to use now. Object of type "Audio".
+       this.data = data.resources.dataArray['mydata'];  //Ready to use now. Object of type String.
 
 }
 ```
@@ -56,11 +60,26 @@ Your code just needs to point out on what urls the assets live, and assign varia
 ## Pictures
 Any picture format that is supported by modern web browsers can be loaded.  
 For example: gif, jpg and png.
-PNG is often preferred for sprites and so on.   JPG can be ok for background and title pictures. 
-GIF may be useful in some cases.
+
+PNG is often preferred for sprites and so on.  JPG can be ok for background and title pictures. 
+GIF may be useful in some other cases, where a palette is preferred over 24 bit colors.
+
+The loaded resource is an Img object, and can be used to draw directly on a canvas. (See HTML / Javascrip Canvas documentation)
 
 ### Sprites
 Sprites can be initialized with a loaded picture as the source.
+
+Sprites animations can be initialized with a loaded picture as the source. 
+
+You need to specify the transparent background color, and the resolution of the collision boxes.
+
+```
+    this.spriteImage = new SpriteImage( 
+              myLoadedPic ,     //loaded image
+              {r: 0, g:0, b:0}, //rgb values of the color to be made transparent
+              { xGranularity: 8, yGranularity: 8 } //collision granularity resolution
+    );
+```
 
 ### Sprite Animations
 Sprites animations can be initialized with a loaded picture as the source.  The loaded picture has to be organized like an image strip.
@@ -79,7 +98,16 @@ transparent background color, and the resolution of the collision boxes.
 ```
 
 ## Sounds & Music
+Sound and music files are wav or mp3 files.  Both formats can contain music or sounds.  MP3 is better on the internet since the 
+file format is much more compact, this means that loading times will be quicker.
+
+Sounds and Music does not need to be initialized.  The Audio object returned from loading the resource can directly be used.
+
 ## Data files
 
---WIP--
+Data files are loaded into a simple string, and can be parsed by using javascript string commands.
+A data file can also be a JSON file. If the extention is ".json", it will be parsed and an Object is created from it.
+Check the "load_data" example.
+
+
 
