@@ -87,7 +87,7 @@ Some pixel editors are:
 ## Misc tools
 
 * Convert Images to ImageStrip - this is a tool to convert a set of images into 1 image strip. You can check it out here: 
-
+  https://joystickandcursorkeys.github.io/game1/convert.html
 
 
 
