@@ -21,10 +21,11 @@ or an IDE (Integrated development environment).
 To create the assets, you can create any paint program for the graphics, and any recording program to make the sounds and any music program to create the music.  In the tools section you will find some links to handy tools.
 
 
-The main 3 things are:
+The main 4 things are:
 1. Knowledge of Javascript
 2. Knowledge of the GAME1 game engine
-3. Include the distributed libraries of GAME1 into you project
+3. Knowledge how to create graphics and sound, or get hold of.
+4. Include the distributed libraries of GAME1 into you project
 
 
 # Testing
