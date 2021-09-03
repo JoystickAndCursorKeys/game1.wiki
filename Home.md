@@ -8,6 +8,10 @@ GAME1 is pronounced as "Game One".
 This is a hobby project for me to program a game with JS / HTML / Canvas.
 Only newer browser are supported that support the **class syntax** in javascript, and html canvas.
 
+DOWNLOAD LINKS:
+
+https://github.com/JoystickAndCursorKeys/game1-distribution/blob/main/README.md
+
 **Tested on:**
 
 * Chrome on Linux
