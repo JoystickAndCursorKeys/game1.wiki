@@ -1,5 +1,16 @@
 # Developing
 
+## Operating System
+
+Games developed with GAME1, can be developed and run on many operating systems.
+This is since GAME1 is a framework for games in the browser.
+So to speak, your OS (Operating System) that you need to be compatible with, are the different browsers that exist.
+
+You can without issues use GAME1 on Mac, Windows or Linux.  
+And probably a host of other operating systems as well.
+
+## Getting started
+
 To develop a game with GAME1, you need 2 things.
 1. The game code.
 2. The game assets.
@@ -68,9 +79,9 @@ If you want to make sprites and have control of what is transparent, and what is
 Many modern paint programs don't really have that.
 
 Some pixel editors are:
-Linux: GrafX2 - See linux software repository
-Windows: PRO MOTION - http://www.cosmigo.com/promotion/index.php (up to 256 colors, license cost)
-Web: Hyperpyxel - https://hyperpyxel.com/ (only modern browsers, old school gui)
+* Linux: GrafX2 - See linux software repository
+* Windows: PRO MOTION - http://www.cosmigo.com/promotion/index.php (up to 256 colors, license cost)
+* Web: Hyperpyxel - https://hyperpyxel.com/ (only modern browsers, old school gui)
 
 ## Misc tools
 
