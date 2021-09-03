@@ -69,8 +69,8 @@ Lighter can be better.
 
 Below are some webservers you can choose.
 
-Linux: lighthttpd
-Windows: mongoose
+* Linux: lighthttpd
+* Windows: mongoose
 
 ## Paint programs
 
