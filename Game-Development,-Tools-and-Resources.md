@@ -51,7 +51,7 @@ However not all browsers are the same.
 This is actually a really big problem that all developer that develop for the browser have to deal with.
 It probably pays off to read up on this, and understand some of the things you can do to keep your code compatible.
 
-##Webserver / HTTP Server
+## Webserver / HTTP Server
 You need a webserver for testing. However it does not need to be a heavy one. 
 Lighter can be better. 
 
@@ -60,7 +60,7 @@ Below are some webservers you can choose.
 Linux: lighthttpd
 Windows: mongoose
 
-##Paint programs
+## Paint programs
 
 There are many paint programs out there.
 Be sure that yours can edit in pixel mode.
@@ -72,7 +72,7 @@ Linux: GrafX2 - See linux software repository
 Windows: PRO MOTION - http://www.cosmigo.com/promotion/index.php (up to 256 colors, license cost)
 Web: Hyperpyxel - https://hyperpyxel.com/ (only modern browsers, old school gui)
 
-##Misc tools
+## Misc tools
 
 
 
