@@ -137,8 +137,9 @@ Post loading allows you to easily modify the sprite, with a number of predefined
 
 Each array entry contains an "f", which is the postload function, and a "par", which is a parameter passed to the function.
 
-In this example, a class caled magic, has 2 functions.
+In this example, a class called "magic", has 2 functions.
 1. scale, scales the picture, before it is used.
 2. mkShadow1, makes a dithered shadow of the image, as was used often in old school games.
 
+Magic is an instance of the SpriteImageMagic class defined in spriteimagemagic.js
 
