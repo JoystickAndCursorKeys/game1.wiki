@@ -110,4 +110,35 @@ A data file can also be a JSON file. If the extention is ".json", it will be par
 Check the "load_data" example.
 
 
+# Post Loading Transformations
+
+Sometimes it can be handy to use a sprite several times.
+
+Examples:
+ - The same sprite in different sizes.
+ - The same sprite in different rotation angles.
+ - The same sprite in different colors. Example, a black version of the sprite can be used as the shadow of the sprite.
+
+Post loading allows you to easily modify the sprite, with a number of predefined transformers.
+
+## Examples usage:
+
+`var postloading = `
+
+   `[ `
+     `{ f:this.magic.scale, par: 0.5 },`
+     `{ f:this.magic.mkShadow1, par: bgColor7 }`
+   `];`
+
+`var si = new SpriteImage( `
+	`pic , postloading,`
+      	`this.collisBoxRes `
+  `);`
+
+Each array entry contains an "f", which is the postload function, and a "par", which is a parameter passed to the function.
+
+In this example, a class caled magic, has 2 functions.
+1. scale, scales the picture, before it is used.
+2. mkShadow1, makes a dithered shadow of the image, as was used often in old school games.
+
 
