@@ -16,6 +16,8 @@ myPlaybook.states = {
 
 ...
 
+
+
 this.playbooks = {
         game: { object: myGame, enter: 'load', definition: this },
 ...
