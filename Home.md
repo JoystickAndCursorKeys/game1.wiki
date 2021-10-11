@@ -31,7 +31,14 @@ Other examples:
 
 or
 
+Experiments and ideas that might make it into the main repository
+[https://joystickandcursorkeys.github.io/game1-experiments/](https://joystickandcursorkeys.github.io/game1-experiments/)
+
+or
+
 A small trailer on Youtube: [https://youtu.be/VxBF2hoixRc](https://youtu.be/VxBF2hoixRc)
+
+
 
 ![](https://i9.ytimg.com/vi/VxBF2hoixRc/mqdefault.jpg?v=6117d1e4&sqp=COiyv4kG&rs=AOn4CLBGvmTSK94fmJyV7Kw84Zusaue9Gg)
 
